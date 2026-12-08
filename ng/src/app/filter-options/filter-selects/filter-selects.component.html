@@ -12,7 +12,7 @@
       >
         <mat-option [value]="null"> Show all </mat-option>
         @for ( option of selectGroup?.Options; track option. Id; ) {
-        <mat-option [value]="option" [disabled]="option?.Disabled">
+        <mat-option [value]="option" [disabled]="$safeNavigationMigration(option?.Disabled)">
           {{ option?.Title }}
         </mat-option>
         }

@@ -1,4 +1,4 @@
-import { Component, inject, computed } from "@angular/core";
+import { Component, inject, computed, ChangeDetectionStrategy } from "@angular/core";
 import { FilterCategoryGroup } from "./filter-options.interfaces";
 import { FilterOptionsService } from "./filter-options.services";
 import { FilterSelectsComponent } from "./filter-selects/filter-selects.component";
@@ -8,6 +8,7 @@ import { MatExpansionModule } from "@angular/material/expansion";
 @Component({
   selector: "app-filter-options",
   templateUrl: "./filter-options.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     MatExpansionModule,
     FilterCheckboxesComponent,

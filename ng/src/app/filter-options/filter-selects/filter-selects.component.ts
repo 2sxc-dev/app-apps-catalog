@@ -1,4 +1,4 @@
-import { Component, input, inject, computed, effect } from "@angular/core";
+import { Component, input, inject, computed, effect, ChangeDetectionStrategy } from "@angular/core";
 import {
   FilterCategoryGroup,
   FilterOption,
@@ -15,6 +15,7 @@ import { appTypeIdToUrlSegment } from "../app-type-url-map";
   selector: "app-filter-selects",
   templateUrl: "./filter-selects.component.html",
   styleUrls: ["./filter-selects.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     FormsModule,
     ReactiveFormsModule,

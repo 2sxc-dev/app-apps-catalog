@@ -1,4 +1,4 @@
-import { Component, inject, input, computed, signal } from "@angular/core";
+import { Component, inject, input, computed, signal, ChangeDetectionStrategy } from "@angular/core";
 import {
   FilterCategoryGroup,
   FilterOption,
@@ -19,6 +19,7 @@ import { JsonPipe } from "@angular/common";
   selector: "app-filter-checkboxes",
   templateUrl: "./filter-checkboxes.component.html",
   styleUrls: ["./filter-checkboxes.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     FormsModule,
     ReactiveFormsModule,

@@ -21,7 +21,7 @@
       <mat-checkbox
         [class.disable]="option?.Disabled"
         (change)="onCheckboxChange(option, $event.checked)"
-        [matTooltip]="option?.Tooltip"
+        [matTooltip]="$safeNavigationMigration(option?.Tooltip)"
         [checked]="isOptionSelected(option)"
       >
         {{ option?.Tag }} {{ isOptionSelected(option) }}

@@ -1,4 +1,4 @@
-import { Component, effect, inject, signal } from "@angular/core";
+import { Component, effect, inject, signal, ChangeDetectionStrategy } from "@angular/core";
 import { FilterOptionsComponent } from "../filter-options/filter-options.component";
 import { AppListComponent } from "../app-list/app-list.component";
 import { FilterOptionsService } from "../filter-options/filter-options.services";
@@ -10,6 +10,7 @@ import { ActivatedRoute, Router } from "@angular/router";
   selector: "main",
   templateUrl: "./main.component.html",
   styleUrls: ["./main.component.scss"],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [FilterOptionsComponent, AppListComponent],
 })
 export class MainComponent {

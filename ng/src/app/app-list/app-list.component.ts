@@ -1,4 +1,4 @@
-import { Component, computed, inject } from "@angular/core";
+import { Component, computed, inject, ChangeDetectionStrategy } from "@angular/core";
 import { AppListItem, AppListItemTag } from "./app-list.interfaces";
 import { FilterOptionsService } from "../filter-options/filter-options.services";
 import { DataService } from "../data-service/data.service";
@@ -11,6 +11,7 @@ import { MatProgressSpinnerModule } from "@angular/material/progress-spinner";
 @Component({
   selector: "app-list",
   templateUrl: "./app-list.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [MatCardModule, MatProgressSpinnerModule, AppListItemComponent],
 })
 export class AppListComponent {

@@ -2,6 +2,7 @@ import { ContentManagerModule, SxcRootModule } from "@2sic.com/sxc-angular";
 import {
   provideHttpClient,
   withInterceptorsFromDi,
+  withXhr
 } from "@angular/common/http";
 import { ApplicationConfig, importProvidersFrom } from "@angular/core";
 import { BrowserModule } from "@angular/platform-browser";
@@ -18,6 +19,6 @@ export const appConfig: ApplicationConfig = {
       SxcRootModule, // this is important in the app-root, as it ensures that context is shared in sub-modules
       ContentManagerModule
     ),
-    provideHttpClient(withInterceptorsFromDi()),
+    provideHttpClient(withXhr(), withInterceptorsFromDi()),
   ],
 };
