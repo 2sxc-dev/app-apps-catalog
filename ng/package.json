@@ -10,8 +10,8 @@
     "build": "ng build",
     "test": "ng test",
     "lint": "ng lint",
-    "local": "ng serve --public-host localhost:4200 --disable-host-check true",
-    "local-ssl": "ng serve --public-host=localhost:4200 --disable-host-check=true --ssl",
+    "local": "ng serve",
+    "local-ssl": "ng serve --ssl",
     "watch-api": "node deploy/watch-local-api.js",
     "build-to-staging": "ng build --configuration production && node deploy/publish.js staging",
     "build-to-live": "ng build --configuration production && node deploy/publish.js live"
